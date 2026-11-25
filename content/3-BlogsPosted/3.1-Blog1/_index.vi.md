@@ -5,8 +5,6 @@ weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
-
-
 # AWS DYNAMODB: TABLE CÒN CAPACITY, VÌ SAO WRITE VẪN BỊ THROTTLING?
 
 Khi vận hành Amazon DynamoDB, bạn có thể gặp tình huống ứng dụng liên tục ghi dữ liệu vào Base Table, CloudWatch cho thấy bảng vẫn còn write capacity, nhưng API thỉnh thoảng trả về `ThrottlingException` hoặc `ProvisionedThroughputExceededException`. Phản xạ đầu tiên thường là tăng Write Capacity hoặc chuyển sang On-Demand, nhưng chưa chắc đó là nguyên nhân: một Global Secondary Index (GSI) có thể đang khiến chính thao tác ghi vào Base Table bị throttling.
@@ -25,7 +23,7 @@ Các điểm chính cần nắm:
 
 ## Hình ảnh
 
-![Sơ đồ GSI back-pressure làm throttle write vào base table](https://github.com/thanhphu12/thanhphu12/blob/main/dynamodb_gsi_throttling.png)
+![Sơ đồ GSI back-pressure làm throttle write vào base table](</images/3-Blog/AWS DYNAMODB.png>)
 
 ## Links bài post
 

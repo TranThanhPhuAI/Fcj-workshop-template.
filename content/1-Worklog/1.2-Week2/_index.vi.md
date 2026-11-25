@@ -1,45 +1,41 @@
 ---
 title: "Worklog Tuần 2"
 date: 2026-09-21
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
 ### Mục tiêu tuần 2
 
-* Tìm hiểu hạ tầng toàn cầu của AWS và các công cụ quản lý dịch vụ AWS.
-* Nắm được kiến thức cơ bản về tối ưu hóa chi phí và các gói AWS Support.
-* Thực hành quản lý chi phí với AWS Budgets và làm việc với AWS Support.
+* Hiểu các loại EC2 instance và lưu trữ cho EC2 (EBS, Instance Store).
+* Làm quen với S3, EFS, FSx, AWS Application Migration Service (MGN) và Lightsail.
+* Dùng Tag và Resource Group để quản lý tài nguyên.
+* Giám sát tài nguyên bằng CloudWatch và mở rộng bằng Auto Scaling Group.
+* Thiết kế kết nối nhiều VPC bằng Transit Gateway và bắt đầu lên kế hoạch dự án cùng nhóm.
 
 ### Công việc thực hiện trong tuần
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | - Xem video First Cloud Journey Kick off 2024 | 21/09/2026 | 21/09/2026 | <https://youtu.be/AQlsd0nWdZk?si=k1HWRqfZMHHNEPTR> |
-| 3 | - Đến công ty, xem các video hướng dẫn vẽ kiến trúc và cách làm workshop | 22/09/2026 | 22/09/2026 | <https://www.youtube.com/watch?v=l8isyDe-GwY&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=2> |
-| 4 | - Xem các video về Module 1 và cách thực hành bài lab | 23/09/2026 | 23/09/2026 | <https://www.youtube.com/watch?v=HxYZAK1coOI&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=4> |
-| 5 | - Tìm hiểu một số chủ đề ứng dụng AWS qua Google Scholar | 24/09/2026 | 24/09/2026 | <https://scholar.google.com/> |
-| 6 | - Tiếp tục tìm hiểu các chủ đề ứng dụng AWS qua Google Scholar | 25/09/2026 | 25/09/2026 | <https://scholar.google.com/> |
+| 2 | - Tìm hiểu Transit Gateway để kết nối nhiều VPC <br> - Tìm hiểu các tình huống thiết kế Transit Gateway phổ biến | 21/09/2026 | 21/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - **Thực hành:** tạo EC2 instance và thử các lựa chọn lưu trữ <br> - So sánh S3, EFS, FSx, MGN và Lightsail <br> - Làm bài tập của module | 22/09/2026 | 22/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Tìm hiểu các chiến lược triển khai EC2 <br> - Brainstorm ý tưởng dự án cùng nhóm <br> - Ghi lại các bài học rút ra | 23/09/2026 | 23/09/2026 | <https://000004.awsstudygroup.com/> |
+| 5 | - Tìm hiểu cách gắn tag và Resource Group <br> - **Thực hành:** gắn tag cho tài nguyên và lọc theo tag | 24/09/2026 | 24/09/2026 | <https://000027.awsstudygroup.com/> |
+| 6 | - Workshop CloudWatch: metric, log và alarm <br> - **Thực hành:** triển khai ứng dụng FCJ Management trong Auto Scaling Group và theo dõi quá trình scale | 25/09/2026 | 25/09/2026 | <https://000006.awsstudygroup.com/> |
 
 ### Kết quả đạt được trong tuần 2
 
-* Hiểu về hạ tầng toàn cầu của AWS (AWS Global Infrastructure) và cách AWS triển khai hệ thống trên nhiều khu vực.
+* Hiểu các loại EC2 instance, EBS và Instance Store.
 
-* Hiểu về các công cụ quản lý dịch vụ AWS, cách truy cập và quản lý tài nguyên trên AWS.
+* So sánh S3, EFS, FSx, MGN, Lightsail và biết khi nào dùng dịch vụ nào.
 
-* Nắm được kiến thức cơ bản về tối ưu hóa chi phí trên AWS và vai trò của AWS Support.
+* Quản lý tài nguyên bằng Tag và Resource Group.
 
-* Thực hành quản lý và kiểm soát chi phí với AWS Budgets:
-  * Tạo Budget bằng Template
-  * Tạo Cost Budget
-  * Tạo Usage Budget
-  * Tạo Reserved Instance (RI) Budget
-  * Tạo Savings Plans Budget
-  * Dọn dẹp (Clean Up) các Budget sau khi hoàn thành bài lab
+* Giám sát ứng dụng bằng metric, log và alarm của CloudWatch.
 
-* Tìm hiểu và thực hành với AWS Support:
-  * Tìm hiểu các gói AWS Support (Support Packages)
-  * Phân biệt các loại Support Request
-  * Thực hành thay đổi Support Package
-  * Thực hành quản lý Support Request
+* Triển khai ứng dụng trong Auto Scaling Group và thấy hệ thống tự động scale.
+
+* Hiểu cách Transit Gateway giúp kết nối nhiều VPC đơn giản hơn.
+
+* Cùng nhóm đưa ra những ý tưởng đầu tiên cho dự án và ghi lại bài học rút ra.

@@ -1,126 +1,144 @@
 ---
 title: "Event 2"
-date: 2026-10-02
+date: 2026-09-29
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Event Report: “AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party”
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### Event Information
 
-### Event Objectives
+- **Date:** Tuesday, September 29, 2026
+- **Time:** 8:00 AM – 5:00 PM (Watch Party)
+- **Location:** 36th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
+- **Main event:** AWS Cloud and AI Day Hanoi, JW Marriott Hotel Hanoi (registration and expo 7:30 AM, keynote 9:00 AM, closing 5:00 PM)
+- **Format:** Free; livestream of the Hanoi event at the Ho Chi Minh City Watch Party
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### Purpose of the Event
 
-### Speakers
+- Catch up on cloud and AI trends, especially agentic AI
+- Learn how to move AI from demo stage to real-world production
+- Learn about new infrastructure in Vietnam: AWS Direct Connect in Hanoi and the Hanoi AWS Local Zone
+- Connect with learners, engineers, and builders across Vietnam
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+### Speaker List
+
+- **Eric Yeo** - Country General Manager (Malaysia, Vietnam, Indochina), AWS
+- **Dr. Werner Vogels** - CTO, Amazon.com
+- **Mai Le** - Director of Product Management, Katalon
+- **Dr. Jens Lottner** - CEO, Techcombank
+- AWS engineers and partner representatives (VPBank, Cloud Kinetics, Katalon)
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Keynote: “Why not make every idea possible?”
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Dr. Werner Vogels** shared AWS's vision of giving builders the tools and resources to make every idea possible
+- Emphasized that agentic AI is redefining what builders can achieve
+- Featured real stories from AWS customers who reached major milestones with the cloud
 
-#### Transitioning to modern application architecture – Microservices
+#### Customer Stories
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **TCBS (Techcom Securities)**: fully adopted **Kiro**, AWS's agentic AI software development environment. More than 460 employees use Kiro, development time dropped by nearly 25%, and 70% of AI-generated code passed the first review
+- **Techcombank (CEO Dr. Jens Lottner)**: presented “Building the AI-First Bank.” The bank has invested for years in three foundations (digitalization, data, and talent) so that AI becomes a new operating foundation, not just a tool
+- **Katalon (Mai Le)**: shared on building a globally competitive product from Vietnam and the challenges of taking agentic AI into real deployment
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Agentic AI - From Demo to Deployment
 
-#### Domain-Driven Design (DDD)
+- **Building software like never before with agentic AI**: building software with agent support (replayed at the HCMC Watch Party)
+- **From Demo to Deployment**: the toughest challenges of running agentic AI in production
+- **Migration at Scale with Agentic AI**: AWS Transform and large-scale migration with agents
+- **Governance note**: agents that call APIs, access internal data, or trigger deployments need controls for identity, authorization, approval, and auditing
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Data Foundation and Platform Engineering
 
-#### Event-Driven Architecture
+- **Build an AI-ready data foundation**: prepare data before applying AI
+- **Platform Engineering at Scale (EKS)**: building an Internal Developer Platform, shared by VPBank
+- **Don't use a Ferrari to Get Phở**: choose a solution that fits the problem, shared by Cloud Kinetics
+- **Guardrails**: consistent deployment patterns, secure defaults, identity boundaries, observability
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### Infrastructure in Vietnam
 
-#### Compute Evolution
+- **AWS Direct Connect in Hanoi**: private, dedicated network connectivity to AWS infrastructure
+- **Hanoi AWS Local Zone** (launched June 19, 2026, ap-southeast-1-han-1a): the first Local Zone in Vietnam, with single-digit millisecond latency
+  - Supports EC2 (C7i, M7i, R7i), EBS, ECS, EKS, VPC, and Application Load Balancer
+  - One of the first Local Zones in Asia Pacific to support **S3 One Zone-IA** and **EBS Local Snapshots**, helping meet data residency requirements
+  - Serves financial services, healthcare, telecom, gaming, media, and government; supports VMware migration and hybrid cloud
+  - Operates as an extension of the Singapore Region, so it uses the same APIs and tools
+- Architecture decisions must weigh latency, resilience, compliance, security, and cost
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+#### Builder Community
 
-#### Amazon Q Developer
+- More than 157,000 people trained in cloud and AI in Vietnam
+- More than 54,000 AWS Study Group members
+- More than 15,000 people in the First Cloud and AI Journey ecosystem
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
+### What I Learned
 
 #### Design Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **From “should we adopt it” to “how do we run it”**: a PoC is easy, but production needs clear ownership, monitoring, security, and cost control
+- **Choose the right-sized technology**: the problem should drive the solution
+- **Measure outcomes**: AI adoption should tie to concrete metrics such as delivery speed, efficiency, and reduced risk
 
 #### Technical Architecture
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- **Agentic AI** changes how we build, migrate, and operate systems
+- **Workload and agent identities** need short-lived credentials and tight authorization
+- **Platform engineering** lets teams move fast while staying safe through secure defaults and shared standards
+- **Local Zone and Direct Connect** are new options for low-latency and data-residency needs
 
 #### Modernization Strategy
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **AI-ready data first, AI second**: a strong data foundation determines results
+- **Phased approach**: move step by step with a roadmap and metrics
+- **Governance from the start**: security, identity, and auditing should not come last
 
-### Applying to Work
+### Applying to My Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Build a small agent**: define access, action scope, and logging clearly
+- **Apply least privilege**: use temporary credentials for workloads in my projects
+- **Choose right-sized solutions**: weigh complexity before picking a service
+- **Measure AI experiments**: track time, cost, and errors
+- **Keep learning**: practice more with agents, identity security, and platform engineering on AWS
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending **AWS Cloud and AI Day Hanoi** through the Watch Party in Ho Chi Minh City was a very useful experience that gave me a clearer view of where cloud and AI are heading in Vietnam. Some highlights:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from speakers and real customers
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- Followed the keynote and sessions live from the main event in Hanoi
+- Through the **TCBS** story with Kiro and **Techcombank**'s AI-First strategy, I better understood how companies move AI from experiments to real operations with measurable results
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Hands-on technical insight
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- Understood how **agentic AI** can support software development and system migration, along with the identity and authorization issues to watch
+- Realized the importance of a **data foundation** and **platform engineering** as AI speeds up development
+- Learned more about **Direct Connect** and the **Hanoi Local Zone** for low-latency and data-residency needs
+- Saw how **tools like Kiro** can shorten development time when used across an organization
+
+#### Networking and exchange
+
+- The Watch Party gave me the chance to meet and talk with people in the AWS community and fellow learners
+- Meeting in person helped me pick up practical experience and expand my network
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
 
-#### Some event photos
-*Add your event photos here*  
+- AI is moving into production fast, so platforms, identity, governance, and observability matter more and more
+- The more we automate, the more we need clear boundaries and consistent controls
+- Community is an effective way to turn new technology into practical knowledge
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+#### Photos from the event
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.1.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.2.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.3.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.4.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/29.10.png)
+> Overall, the event gave me cloud and AI knowledge and also changed how I think: new technology only has value when it becomes a safe, reliable, and governable system.

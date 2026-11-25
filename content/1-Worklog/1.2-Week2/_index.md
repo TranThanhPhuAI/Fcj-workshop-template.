@@ -1,57 +1,41 @@
 ---
 title: "Week 2 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-09-21
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 2 Objectives
 
-### Week 2 Objectives:
+* Understand EC2 instance types and EC2 storage (EBS, Instance Store).
+* Get to know S3, EFS, FSx, AWS Application Migration Service (MGN) and Lightsail.
+* Use Tags and Resource Groups to organize resources.
+* Monitor resources with CloudWatch and scale with Auto Scaling Groups.
+* Design multi-VPC connectivity with Transit Gateway and start planning the project with the team.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Tasks | Start Date | End Date | Reference Material |
+| --- | ----- | ---------- | -------- | ------------------ |
+| 2 | - Learn Transit Gateway for connecting multiple VPCs <br> - Study common Transit Gateway design scenarios | 21/09/2026 | 21/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - **Hands-on:** launch EC2 instances and test storage options <br> - Compare S3, EFS, FSx, MGN and Lightsail <br> - Do the module exercises | 22/09/2026 | 22/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Learn EC2 deployment strategies <br> - Brainstorm project ideas with the team <br> - Write down lessons learned | 23/09/2026 | 23/09/2026 | <https://000004.awsstudygroup.com/> |
+| 5 | - Learn resource tagging and Resource Groups <br> - **Hands-on:** tag resources and filter them by tag | 24/09/2026 | 24/09/2026 | <https://000027.awsstudygroup.com/> |
+| 6 | - CloudWatch workshop: metrics, logs and alarms <br> - **Hands-on:** deploy the FCJ Management app in an Auto Scaling Group and watch it scale | 25/09/2026 | 25/09/2026 | <https://000006.awsstudygroup.com/> |
 
+### Week 2 Achievements
 
-### Week 2 Achievements:
+* Understood EC2 instance types, EBS and Instance Store.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* Compared S3, EFS, FSx, MGN and Lightsail and know when to use each.
 
-* Successfully created and configured an AWS Free Tier account.
+* Organized resources with Tags and Resource Groups.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* Monitored an application with CloudWatch metrics, logs and alarms.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* Deployed an application in an Auto Scaling Group and saw it scale automatically.
 
-* Used AWS CLI to perform basic operations such as:
+* Understood how Transit Gateway simplifies connecting many VPCs.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Worked with the team on the first project ideas and wrote down lessons learned.

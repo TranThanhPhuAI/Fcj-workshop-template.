@@ -1,109 +1,144 @@
 ---
 title: "Event 2"
-date: 2026-10-02
+date: 2026-09-29
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
+# Bài thu hoạch “AWS Cloud and AI Day Hanoi 2026 – Watch Party TP.HCM”
 
-# Bài thu hoạch “Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam”
+### Thông Tin Sự Kiện
+
+- **Ngày:** Thứ Ba, 29/09/2026
+- **Thời gian:** 8:00 – 17:00 (Watch Party)
+- **Địa điểm:** Tầng 36, Bitexco Financial Tower, 2 Hải Triều, phường Sài Gòn, TP.HCM
+- **Sự kiện chính:** AWS Cloud and AI Day Hanoi, JW Marriott Hotel Hà Nội (7:30 đăng ký và expo, 9:00 keynote, 17:00 kết thúc)
+- **Hình thức:** Miễn phí; phát trực tiếp sự kiện Hà Nội tại Watch Party TP.HCM
 
 ### Mục Đích Của Sự Kiện
 
-- Gặp gỡ, trao đổi với Dr. Werner Vogels, CTO của Amazon, trong buổi giao lưu dành cho cộng đồng
-- Chia sẻ góc nhìn về cloud computing, AI và tương lai công nghệ tại Việt Nam
-- Học từ kinh nghiệm hơn hai thập kỷ xây dựng hạ tầng quy mô toàn cầu tại Amazon và AWS
-- Kết nối với sinh viên, kỹ sư và chuyên gia trong cộng đồng
+- Cập nhật xu hướng cloud và AI, đặc biệt là agentic AI
+- Chia sẻ cách đưa AI từ giai đoạn demo sang triển khai thực tế (production)
+- Giới thiệu hạ tầng mới tại Việt Nam: AWS Direct Connect tại Hà Nội và Hanoi AWS Local Zone
+- Kết nối cộng đồng học viên, kỹ sư và builders tại Việt Nam
 
 ### Danh Sách Diễn Giả
 
-- **Dr. Werner Vogels** - Chief Technology Officer, Amazon
-- **Cộng đồng AWS Study Group** - tổ chức và phát trực tiếp buổi chia sẻ
+- **Eric Yeo** - Country General Manager (Malaysia, Vietnam, Indochina), AWS
+- **Dr. Werner Vogels** - CTO, Amazon.com
+- **Mai Le** - Director of Product Management, Katalon
+- **Dr. Jens Lottner** - CEO, Techcombank
+- Các kỹ sư AWS và đại diện đối tác (VPBank, Cloud Kinetics, Katalon)
 
 ### Nội Dung Nổi Bật
 
-#### Câu Chuyện Amazon: Từ Cơ Sở Dữ Liệu Quan Hệ Đến DynamoDB
+#### Keynote: “Why not make every idea possible?”
 
-- Khi Dr. Vogels gia nhập Amazon, không có phần mềm thương mại nào đáp ứng được quy mô vận hành của công ty
-- Vào một ngày mua sắm cao điểm, cụm cơ sở dữ liệu quan hệ quá tải, lưu trữ dữ liệu khách hàng ngừng hoạt động trong một ngày
-- Kiểm tra cho thấy khoảng **70% truy vấn là key-value đơn giản**, 20% dùng một bảng riêng lẻ, chỉ **10% cần đầy đủ tính năng quan hệ**
-- Amazon xây dựng kho key-value phân tán của riêng mình, nền tảng cho **Dynamo và DynamoDB**
-- **Bài học:** ở quy mô cực lớn, phần mềm có sẵn có thể thành rủi ro vận hành, và đôi khi cần tự xây công nghệ cho bài toán cốt lõi
+- **Dr. Werner Vogels** chia sẻ tầm nhìn về việc AWS trang bị công cụ và tài nguyên để builders biến mọi ý tưởng thành khả thi
+- Nhấn mạnh agentic AI đang định nghĩa lại những gì builders có thể làm
+- Có các câu chuyện thật từ khách hàng AWS đã đạt được cột mốc lớn nhờ cloud
 
-#### Bài Học Về Operational Excellence
+#### Câu Chuyện Khách Hàng
 
-- **Đo ở P99.9:** độ trễ trung bình che giấu trải nghiệm tệ nhất, cần tối ưu phần đuôi
-- **Giả định sẽ có lỗi:** thiết kế để hệ thống sống sót khi mất một hoặc hai data center
-- **GameDay:** chủ động ngắt kết nối data center production để kiểm tra failover và khôi phục tự động
-- **Pay-as-you-go:** không ràng buộc hợp đồng dài hạn, nhà cung cấp phải “kiếm” khách hàng mỗi ngày
+- **TCBS (Techcom Securities)**: áp dụng đầy đủ **Kiro**, môi trường phát triển phần mềm dùng agentic AI của AWS. Hơn 460 nhân viên dùng Kiro, thời gian phát triển giảm gần 25%, và 70% code do AI tạo ra đạt yêu cầu ở lần review đầu
+- **Techcombank (CEO Dr. Jens Lottner)**: trình bày “Building the AI-First Bank”. Ngân hàng đầu tư nhiều năm vào ba nền tảng là số hóa, dữ liệu và nhân tài để AI trở thành nền tảng vận hành mới, không chỉ là công cụ
+- **Katalon (Mai Le)**: chia sẻ về xây dựng sản phẩm tầm quốc tế từ Việt Nam và thách thức đưa agentic AI vào triển khai thực tế
 
-#### Renaissance Developer: Năm Phẩm Chất
+#### Agentic AI - Từ Demo Đến Triển Khai
 
-- **Tò mò và học liên tục:** công cụ thay đổi không ngừng
-- **Tư duy hệ thống:** hiểu cách các dịch vụ tương tác ở quy mô lớn, không chỉ một module
-- **Làm chủ (ownership):** kỹ sư vẫn chịu trách nhiệm về lỗi production, bảo mật và kiến trúc, kể cả khi AI viết code
-- **Kiến thức hình chữ T:** chuyên sâu một lĩnh vực và hiểu rộng các lĩnh vực liền kề
-- **Giao tiếp:** tìm ra vấn đề kinh doanh thật phía sau yêu cầu chạy theo trào lưu, và giải thích đánh đổi (ví dụ chi phí giữa uptime 99,99% và 99%)
+- **Building software like never before with agentic AI**: xây dựng phần mềm với sự hỗ trợ của agent (session phát lại tại Watch Party TP.HCM)
+- **From Demo to Deployment**: những thách thức khó nhất khi đưa agentic AI vào vận hành
+- **Migration at Scale with Agentic AI**: AWS Transform và di chuyển hệ thống quy mô lớn bằng agent
+- **Lưu ý quản trị**: agent gọi API, truy cập dữ liệu nội bộ hoặc kích hoạt deployment cần kiểm soát về danh tính, phân quyền, phê duyệt và kiểm toán
 
-#### Lời Khuyên Về AI Cho Developer Và Sinh Viên
+#### Nền Tảng Dữ Liệu Và Platform Engineering
 
-- AI rút ngắn thời gian tạo prototype từ vài tuần xuống vài giờ
-- AI giống một “trình biên dịch ngôn ngữ tự nhiên” không chính xác tuyệt đối, kết quả cần con người kiểm tra về bảo mật, trường hợp biên và hiệu năng
-- AI giỏi các việc lặp lại, còn phán đoán, sáng tạo, sự đồng cảm và niềm tự hào nghề nghiệp vẫn là thế mạnh của con người
+- **Build an AI-ready data foundation**: chuẩn bị dữ liệu trước khi áp dụng AI
+- **Platform Engineering at Scale (EKS)**: xây dựng Internal Developer Platform, chia sẻ từ VPBank
+- **Don't use a Ferrari to Get Phở**: chọn giải pháp vừa đủ cho bài toán, chia sẻ từ Cloud Kinetics
+- **Guardrails**: mẫu triển khai thống nhất, cấu hình bảo mật mặc định, ranh giới danh tính, khả năng quan sát
+
+#### Hạ Tầng Tại Việt Nam
+
+- **AWS Direct Connect tại Hà Nội**: kết nối mạng riêng, chuyên dụng tới hạ tầng AWS
+- **Hanoi AWS Local Zone** (ra mắt 19/6/2026, ap-southeast-1-han-1a): Local Zone đầu tiên tại Việt Nam, độ trễ một chữ số mili giây
+  - Hỗ trợ EC2 (C7i, M7i, R7i), EBS, ECS, EKS, VPC và Application Load Balancer
+  - Là một trong những Local Zone đầu tiên ở châu Á - Thái Bình Dương hỗ trợ **S3 One Zone-IA** và **EBS Local Snapshots** để đáp ứng yêu cầu lưu trữ dữ liệu trong nước
+  - Phục vụ tài chính, y tế, viễn thông, game, truyền thông, chính phủ; hỗ trợ di chuyển VMware và hybrid cloud
+  - Hoạt động như phần mở rộng của Region Singapore nên dùng chung API và công cụ
+- Quyết định kiến trúc cần cân nhắc độ trễ, khả năng chịu lỗi, tuân thủ, bảo mật và chi phí
+
+#### Cộng Đồng Builder
+
+- Hơn 157.000 người được đào tạo về cloud và AI tại Việt Nam
+- Hơn 54.000 thành viên AWS Study Group
+- Hơn 15.000 người trong hệ sinh thái First Cloud and AI Journey
 
 ### Những Gì Học Được
 
 #### Tư Duy Thiết Kế
 
-- **Đo lường đúng chỉ số:** tối ưu trải nghiệm của người dùng tệ nhất, không chỉ mức trung bình
-- **Thiết kế cho sự cố:** lỗi sẽ xảy ra, nên cần kiểm thử khả năng phục hồi thường xuyên
-- **Chọn đúng công cụ cho đúng quy mô:** khi giải pháp có sẵn không đáp ứng, cần dám điều chỉnh hoặc xây mới
+- **Từ “có nên dùng” sang “vận hành thế nào”**: làm PoC thì dễ, nhưng production cần quyền sở hữu rõ ràng, giám sát, bảo mật và kiểm soát chi phí
+- **Chọn công nghệ vừa đủ**: bài toán quyết định giải pháp
+- **Đo lường kết quả**: ứng dụng AI cần gắn với chỉ số cụ thể như tốc độ giao hàng, hiệu quả, giảm rủi ro
 
 #### Kiến Trúc Kỹ Thuật
 
-- Hiểu vì sao nhiều workload chỉ cần **key-value** thay vì cơ sở dữ liệu quan hệ đầy đủ, và đó là nguồn gốc của DynamoDB
-- Nhận ra giá trị của **GameDay** và thiết kế đa data center để tăng độ sẵn sàng
-- Hiểu đánh đổi giữa **chi phí và mức độ sẵn sàng** (99% so với 99,99%)
+- **Agentic AI** thay đổi cách phát triển, di chuyển và vận hành hệ thống
+- **Danh tính của workload và agent** cần quản lý bằng thông tin xác thực ngắn hạn và phân quyền chặt chẽ
+- **Platform engineering** giúp đội phát triển nhanh nhưng vẫn an toàn nhờ các mặc định bảo mật và chuẩn chung
+- **Local Zone và Direct Connect** là lựa chọn mới cho bài toán độ trễ thấp và dữ liệu nội địa
 
-#### Phát Triển Bản Thân
+#### Chiến Lược Hiện Đại Hóa
 
-- Hướng tới hình mẫu **Renaissance Developer**: học liên tục, tư duy hệ thống, làm chủ kết quả, hiểu rộng và giao tiếp tốt
-- Dùng AI như công cụ tăng tốc nhưng **giữ con người trong vòng kiểm soát**
+- **AI-ready data trước, AI sau**: nền tảng dữ liệu tốt quyết định hiệu quả
+- **Phased approach**: đi từng bước, có lộ trình và chỉ số đo lường
+- **Governance từ đầu**: bảo mật, danh tính và kiểm toán không nên để sau cùng
 
 ### Ứng Dụng Vào Công Việc
 
-- **Dùng AI có kiểm soát:** luôn review code do AI tạo về bảo mật, trường hợp biên và hiệu năng
-- **Theo dõi độ trễ ở P99/P99.9** trong các bài lab thay vì chỉ nhìn giá trị trung bình
-- **Thử thiết kế chịu lỗi:** mô phỏng sự cố và kiểm tra khả năng tự phục hồi
-- **Phân tích workload** trước khi chọn cơ sở dữ liệu, cân nhắc key-value như DynamoDB cho truy vấn đơn giản
-- **Rèn kỹ năng giao tiếp:** giải thích đánh đổi kỹ thuật và chi phí cho người không chuyên
+- **Xây thử một agent nhỏ**: xác định rõ quyền truy cập, phạm vi hành động và cách ghi log
+- **Áp dụng least privilege**: dùng thông tin xác thực tạm thời cho workload trong dự án
+- **Chọn giải pháp vừa đủ**: cân nhắc độ phức tạp trước khi chọn dịch vụ
+- **Đo lường thử nghiệm AI**: theo dõi thời gian, chi phí và lỗi
+- **Tiếp tục học**: thực hành thêm về agent, bảo mật danh tính và platform engineering trên AWS
 
 ### Trải nghiệm trong event
 
-Theo dõi buổi **Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam** là một trải nghiệm đáng nhớ, được lắng nghe một trong những nhà lãnh đạo có ảnh hưởng lớn nhất của ngành cloud. Một số trải nghiệm nổi bật:
+Tham dự **AWS Cloud and AI Day Hanoi** qua Watch Party tại TP.HCM là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn rõ hơn về hướng đi của cloud và AI tại Việt Nam. Một số trải nghiệm nổi bật:
 
-#### Học hỏi từ một nhà lãnh đạo công nghệ
+#### Học hỏi từ các diễn giả và khách hàng thực tế
 
-- Nghe câu chuyện thực tế về việc Amazon gặp sự cố ở quy mô lớn và từ đó xây DynamoDB
-- Hiểu hơn tư duy xây dựng hệ thống: đo ở đuôi phân phối, giả định sẽ lỗi và luyện tập khôi phục
+- Được theo dõi trực tiếp keynote và các session từ sự kiện chính tại Hà Nội
+- Qua câu chuyện của **TCBS** với Kiro và **Techcombank** với chiến lược AI-First, tôi hiểu hơn cách doanh nghiệp đưa AI từ thử nghiệm sang vận hành thực tế, có số liệu đo lường cụ thể
 
-#### Trải nghiệm tư duy nghề nghiệp
+#### Trải nghiệm kỹ thuật thực tế
 
-- Khái niệm **Renaissance Developer** giúp tôi nhìn lại kỹ năng cần rèn luyện trong thời đại AI
-- Thông điệp “AI viết code nhưng kỹ sư vẫn chịu trách nhiệm” khiến tôi quan tâm hơn tới việc hiểu và kiểm tra mã
+- Hiểu **agentic AI** có thể hỗ trợ phát triển phần mềm và di chuyển hệ thống ra sao, cùng những vấn đề về danh tính và phân quyền cần quan tâm
+- Nhận ra tầm quan trọng của **nền tảng dữ liệu** và **platform engineering** khi AI tăng tốc độ phát triển
+- Biết thêm về **Direct Connect** và **Hanoi Local Zone** cho các bài toán độ trễ thấp và dữ liệu nội địa
+- Thấy rõ **công cụ như Kiro** có thể rút ngắn thời gian phát triển khi được dùng ở quy mô cả tổ chức
 
 #### Kết nối và trao đổi
 
-- Buổi chia sẻ do cộng đồng AWS Study Group tổ chức, tạo cơ hội kết nối với các bạn cùng học Cloud và AI
-- Mở rộng mạng lưới quan hệ trong cộng đồng tại TP.HCM
+- Watch Party tạo cơ hội gặp gỡ, trao đổi với các anh chị trong cộng đồng AWS và các bạn cùng học tập
+- Việc kết nối trực tiếp giúp tôi học thêm kinh nghiệm thực tế và mở rộng mạng lưới quan hệ
 
 #### Bài học rút ra
 
-- Ở quy mô lớn, vấn đề vận hành quan trọng không kém tính năng
-- AI là công cụ tăng tốc, còn phán đoán và trách nhiệm vẫn thuộc về con người
-- Học liên tục và tư duy hệ thống là nền tảng để giữ vững giá trị nghề nghiệp
+- AI đang đi nhanh vào production, nên nền tảng, danh tính, quản trị và khả năng quan sát ngày càng quan trọng
+- Tự động hóa càng nhiều thì càng cần ranh giới rõ ràng và kiểm soát nhất quán
+- Cộng đồng là cách hiệu quả để biến công nghệ mới thành kiến thức thực hành
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, buổi giao lưu cho tôi những bài học cụ thể về xây dựng hệ thống đáng tin cậy và cách phát triển bản thân thành một kỹ sư có tư duy hệ thống trong thời đại AI.
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.1.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.2.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.3.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/event2-29-10.4.png)
+
+![AWS Cloud and AI Day](/images/4-EventParticipated/29.10.png)
+> Tổng thể, sự kiện không chỉ cung cấp kiến thức về cloud và AI mà còn giúp tôi thay đổi cách tư duy: công nghệ mới chỉ có giá trị khi được biến thành hệ thống an toàn, đáng tin cậy và quản trị được.

@@ -25,7 +25,7 @@ Practical rule: create Gateway Endpoints for S3 and DynamoDB from the start in e
 
 ## Images
 
-![Diagram comparing NAT Gateway and Gateway Endpoint](https://github.com/thanhphu12/thanhphu12/blob/main/nat_gateway_vs_gateway_endpoint.png)
+![Diagram comparing NAT Gateway and Gateway Endpoint](</images/3-Blog/NAT Gateway.png>)
 
 ## Link to original article
 

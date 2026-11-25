@@ -1,123 +1,121 @@
 ---
 title: "Event 1"
-date: 2026-09-29
+date: 2026-09-26
 weight: 1
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.1 </b> "
 ---
 
+# Event Report: “Buildrathon Kickoff: Code the Future with CMC Global”
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### Purpose of the Event
 
-### Event Objectives
+- Kick off the Buildathon competition in the First Cloud AI Journey (FCAJ) program, supported by AWS and CMC Global
+- Get an overview of AWS Cloud, Generative AI, and how to build AI agents with AWS services
+- Hear career guidance in Cloud and AI
+- Practice building an AI solution through a mini challenge, and practice interviews
+- Connect with teammates and the learner community
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### Speaker List
 
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Thien Lu** - Program Manager, FCAJ
+- **Truong Bui** - Tech Lead, CMC Global
+- **Phong Pham** - Program Manager, FCAJ
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### General Information
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Time:** Saturday, September 26, 2026, 9:00 – 12:00
+- **Venue:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+- **Message:** Don't just learn Cloud and AI for knowledge; build real products, gain lifelong teammates, and make your mark in the tech world
 
-#### Transitioning to modern application architecture – Microservices
+#### Buildathon Kickoff (09:00 – 09:30)
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Introduction to the Buildathon challenge, event objectives, and judging criteria
+- Overview of AWS Cloud, Generative AI, and how AI agents are built on AWS services
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Ice-breaking (09:30 – 09:45)
 
-#### Domain-Driven Design (DDD)
+- Get to know participants and share backgrounds and interests in AWS and AI
+- Prepare to collaborate during the challenge
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Talkshow: Building a Career in Cloud & AI (09:45 – 10:30)
 
-#### Event-Driven Architecture
+- Professionals share cloud and AI trends, real projects, and career paths
+- How organizations use AWS and agentic AI
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### Q&A (10:30 – 10:45)
 
-#### Compute Evolution
+- Questions on AWS, Generative AI, career development, certifications, and the Buildathon
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+#### Hands-on: AI Agent Challenge (10:45 – 11:15)
 
-#### Amazon Q Developer
+- Build an AI solution on AWS using **prompt engineering**, **RAG (Retrieval-Augmented Generation)**, **knowledge bases**, and **AI agents**
+- Mentors provide direct support
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+#### Closing and Mock Interview (11:15 – 12:00)
 
-### Key Takeaways
+- Wrap-up, learning resources, upcoming community activities, and a group photo
+- **Mock interviews** for Cloud Engineer, DevOps, Data Engineer, and Solution Architect roles, with feedback on technical knowledge, communication, AWS fundamentals, and career readiness
 
-#### Design Mindset
+### What I Learned
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+#### Learning Mindset
 
-#### Technical Architecture
+- **Learn by building:** building real products makes knowledge stick
+- **Teamwork:** a Buildathon requires coordination, task splitting, and clear communication
+- **Career preparation:** communication and fundamentals matter as much as technical expertise
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+#### Technical Knowledge
 
-#### Modernization Strategy
+- Grasped **prompt engineering**, **RAG**, **knowledge bases**, and **AI agents** on AWS
+- Understood the path from an idea to a working AI solution
+- Learned about career roles in the cloud ecosystem (Cloud Engineer, DevOps, Data Engineer, Solution Architect)
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+#### Soft Skills
 
-### Applying to Work
+- Getting to know teammates quickly and presenting ideas
+- Receiving feedback to improve interview answers
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+### Applying to My Work
+
+- **Prepare for the Buildathon:** pick a clear problem, assign team roles, and plan around milestones
+- **Practice AI agents:** build a small app using RAG and knowledge bases on AWS
+- **Review for interviews:** practice AWS fundamentals and presentation skills
+- **Stay connected:** join FCAJ community activities to keep learning and get mentor support
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Joining the **Buildrathon Kickoff** was a useful experience, combining learning, hands-on practice, and networking on the spot. Some highlights:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from the speakers
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- Heard from FCAJ program managers and CMC Global's Tech Lead about career direction and technology
+- Better understood the goals and format of the Buildathon competition
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Hands-on experience
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+- The **AI Agent Challenge** let me try building an AI solution with RAG and knowledge bases with mentor support
+- The **Mock Interview** gave me a chance to practice interviewing and get direct feedback
+
+#### Networking and exchange
+
+- The ice-breaking activity helped me meet people who share an interest in Cloud and AI
+- I could ask mentors directly about AWS, certifications, and career direction
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
 
-#### Some event photos
-*Add your event photos here*  
+- Learning Cloud and AI works best when tied to building real products
+- Teammates and community help you go further than learning alone
+- Career preparation needs a mix of technical skill, communication, and confidence
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+#### Photos from the event
+![Buildathon Kickoff](/images/4-EventParticipated/event26-9.png)
+
+![Buildathon Kickoff](/images/4-EventParticipated/269-1.png)
+
+![Buildathon Kickoff](/images/4-EventParticipated/269-2.png)
+
+![Buildathon Kickoff](/images/4-EventParticipated/269-3.png)
+> Overall, the kickoff motivated me to start building real products, connect with teammates, and gain a clearer career direction in Cloud and AI.

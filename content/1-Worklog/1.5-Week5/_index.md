@@ -8,56 +8,31 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives
 
-* Learn about Amazon RDS and how to store data on AWS.
-* Understand how to create and manage a MySQL database on RDS.
-* Practice connecting to, querying, and backing up data on RDS.
-* Learn how to secure and monitor database activity.
+* Understand database fundamentals and the difference between OLTP and OLAP.
+* Learn Amazon RDS, Amazon Redshift and Amazon ElastiCache.
+* Practice SQL from the basics to advanced queries.
+* Learn best practices for deploying and optimizing databases on AWS.
 
 ### Tasks Carried Out This Week
 
 | Day | Tasks | Start Date | End Date | Reference Material |
 | --- | ----- | ---------- | -------- | ------------------ |
-| Mon | - Learn about Amazon RDS and how it works. <br> - Learn about the database engines: <br>&emsp; + MySQL. <br>&emsp; + PostgreSQL. <br>&emsp; + MariaDB. <br> - Learn about DB instances and how to manage databases on RDS. | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue | - Learn how to create an RDS database on AWS. <br> - Learn about DB Subnet Groups and Security Groups for RDS. <br> - **Hands-on:** <br>&emsp; + Create an RDS MySQL database. <br>&emsp; + Configure the database settings. <br>&emsp; + Check the RDS status after creation. | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed | - Learn how to connect to RDS MySQL. <br> - Learn about the database endpoint and port. <br> - **Hands-on:** <br>&emsp; + Connect from EC2 to RDS. <br>&emsp; + Create a database and a table. <br>&emsp; + Run SQL statements to insert and view data. | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu | - Learn how to back up data on RDS. <br>&emsp; + Automated Backup. <br>&emsp; + Manual Snapshot. <br> - **Hands-on:** <br>&emsp; + Create a snapshot of the database. <br>&emsp; + Check the backups. <br> - Learn how to restore data from a snapshot. | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri | - Learn how to manage and monitor RDS. <br> - **Hands-on:** <br>&emsp; + Check the metrics in CloudWatch. <br>&emsp; + View the logs and the database status. <br>&emsp; + Re-test the connection and MySQL queries. <br>&emsp; + Delete resources that are no longer in use. <br> - Summarize what was learned during the week. | 16/10/2026 | 16/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 2 | - Database concepts: keys, indexing, partitioning, execution plans, buffers and logs <br> - RDBMS vs NoSQL <br> - OLTP vs OLAP | 12/10/2026 | 12/10/2026 | <https://www.youtube.com/watch?v=OOD2RwWuLRw&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=217> |
+| 3 | - Learn Amazon Redshift and ElastiCache <br> - **Hands-on:** Lab 5 (Amazon RDS) and Lab 43 (DMS & SCT) | 13/10/2026 | 13/10/2026 | <https://docs.aws.amazon.com/redshift/> <br> <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Basic SQL: SELECT, INSERT, UPDATE, DELETE <br> - JOIN, GROUP BY, ORDER BY | 14/10/2026 | 14/10/2026 | <https://www.w3schools.com/sql/> |
+| 5 | - Advanced SQL: subqueries, aggregate functions and constraints <br> - Query optimization | 15/10/2026 | 15/10/2026 | <https://www.w3schools.com/sql/> |
+| 6 | - **Hands-on with Amazon RDS:** <br> &emsp; + Launch and connect to a database <br> &emsp; + Run queries <br> &emsp; + Back up, take snapshots and restore | 16/10/2026 | 16/10/2026 | <https://docs.aws.amazon.com/rds/> |
 
 ### Week 5 Achievements
 
-* Understood that Amazon RDS is a managed relational database service on AWS that reduces the manual work of installing and managing databases.
+* Understood database fundamentals and when to use OLTP or OLAP systems.
 
-* Learned about some popular database engines on RDS:
-  * MySQL: a relational database commonly used in web applications.
-  * PostgreSQL: a database management system with many advanced features.
-  * MariaDB: a database management system compatible with MySQL.
+* Got hands-on with RDS, Redshift and ElastiCache.
 
-* Learned how to create and configure RDS MySQL:
-  * Created a DB instance and chose a suitable configuration.
-  * Used a DB Subnet Group to define the network for the database.
-  * Configured a Security Group to allow connections to RDS.
-  * Checked the database status after creation.
+* Completed Lab 5 (RDS), the Redshift lab and Lab 43 (DMS & SCT).
 
-* Practiced connecting to and using RDS MySQL:
-  * Connected from EC2 to RDS through the endpoint and port.
-  * Created a database and a table to store data.
-  * Used basic SQL statements such as CREATE, INSERT, and SELECT.
-  * Verified the data after inserting it into the database.
+* Wrote SQL from basic CRUD queries to subqueries and aggregates.
 
-* Learned how to back up and restore data on RDS:
-  * Automated Backup: automatically backs up data according to the configuration.
-  * Manual Snapshot: creates a manual backup when needed.
-  * Learned to use a snapshot to restore a database.
+* Backed up, took snapshots of and restored an RDS database.
 
-* Learned how to monitor database activity:
-  * Checked the DB instance status in the AWS Console.
-  * Monitored CPU, storage space, and the number of connections.
-  * Viewed logs to find the cause when the database runs into errors.
-  * Checked connectivity and the ability to query data.
-
-* Gained a better understanding of how AWS services work together:
-  * EC2 runs the application and connects to the database.
-  * RDS stores and manages the data.
-  * VPC and Security Groups control connectivity between resources.
-
-* Learned how to check for and delete unused resources after finishing a lab to avoid unnecessary AWS costs.
+* Learned how to apply database theory when designing architectures on AWS.

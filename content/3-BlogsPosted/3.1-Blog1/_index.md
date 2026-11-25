@@ -4,8 +4,7 @@ date: 2026-11-15
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
----
-
+--- 
 
 # AWS DYNAMODB: THE TABLE STILL HAS CAPACITY, SO WHY ARE WRITES BEING THROTTLED?
 
@@ -25,7 +24,7 @@ This matters especially when designing a GSI for a write-heavy workload: a singl
 
 ## Image
 
-![Diagram of GSI back-pressure throttling writes to the base table](https://github.com/thanhphu12/thanhphu12/blob/main/dynamodb_gsi_throttling.png)
+![Diagram of GSI back-pressure throttling writes to the base table](</images/3-Blog/AWS DYNAMODB.png>)
 
 ## Links
 

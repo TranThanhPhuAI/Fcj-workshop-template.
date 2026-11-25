@@ -22,9 +22,10 @@ Các điểm chính cần nắm:
 
 Quy tắc thực tế: tạo Gateway Endpoint cho S3 và DynamoDB ngay từ đầu cho mọi VPC có private subnet. Đôi khi hóa đơn cao không vì hệ thống dùng nhiều, mà vì traffic đang đi sai đường.
 
-## Hình ảnh
+## Hình ảnh 
+(fcj-workshop-template-main\static\images\3-Blog\NAT Gateway.png)
 
-![Sơ đồ so sánh NAT Gateway và Gateway Endpoint](https://github.com/thanhphu12/thanhphu12/blob/main/nat_gateway_vs_gateway_endpoint.png)
+![Sơ đồ so sánh NAT Gateway và Gateway Endpoint](</images/3-Blog/NAT Gateway.png>)
 
 ## Link bài post 
 

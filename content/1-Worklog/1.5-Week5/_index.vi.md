@@ -5,63 +5,34 @@ weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 5
 
-### Mục tiêu tuần 5:
+* Hiểu kiến thức nền tảng về cơ sở dữ liệu và sự khác nhau giữa OLTP và OLAP.
+* Tìm hiểu Amazon RDS, Amazon Redshift và Amazon ElastiCache.
+* Luyện SQL từ cơ bản đến các truy vấn nâng cao.
+* Tìm hiểu best practice khi triển khai và tối ưu cơ sở dữ liệu trên AWS.
 
-* Tìm hiểu Amazon RDS và cách lưu trữ dữ liệu trên AWS.
-* Hiểu cách tạo và quản lý cơ sở dữ liệu MySQL trên RDS.
-* Thực hành kết nối, truy vấn và sao lưu dữ liệu trên RDS.
-* Tìm hiểu cách bảo mật và theo dõi hoạt động của Database.
+### Công việc thực hiện trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2 | - Tìm hiểu Amazon RDS và cách hoạt động.<br> - Tìm hiểu các Database Engine:<br>&emsp; + MySQL.<br>&emsp; + PostgreSQL.<br>&emsp; + MariaDB.<br> - Tìm hiểu DB Instance và cách quản lý Database trên RDS. | 12/10/2026 | 12/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | - Tìm hiểu cách tạo RDS Database trên AWS.<br> - Tìm hiểu DB Subnet Group và Security Group cho RDS.<br> - **Thực hành:**<br>&emsp; + Tạo RDS MySQL.<br>&emsp; + Cấu hình thông tin Database.<br>&emsp; + Kiểm tra trạng thái RDS sau khi tạo. | 13/10/2026 | 13/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 4 | - Tìm hiểu cách kết nối với RDS MySQL.<br> - Tìm hiểu Endpoint và Port của Database.<br> - **Thực hành:**<br>&emsp; + Kết nối từ EC2 đến RDS.<br>&emsp; + Tạo Database và Table.<br>&emsp; + Thực hiện các câu lệnh SQL để thêm và xem dữ liệu. | 14/10/2026 | 14/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 5 | - Tìm hiểu cách sao lưu dữ liệu trên RDS.<br>&emsp; + Automated Backup.<br>&emsp; + Manual Snapshot.<br> - **Thực hành:**<br>&emsp; + Tạo Snapshot cho Database.<br>&emsp; + Kiểm tra các bản sao lưu.<br> - Tìm hiểu cách khôi phục dữ liệu từ Snapshot. | 15/10/2026 | 15/10/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | - Tìm hiểu cách quản lý và theo dõi RDS.<br> - **Thực hành:**<br>&emsp; + Kiểm tra Metrics trên CloudWatch.<br>&emsp; + Xem Logs và trạng thái Database.<br>&emsp; + Kiểm tra lại kết nối và truy vấn MySQL.<br>&emsp; + Xóa các tài nguyên không còn sử dụng.<br> - Tổng hợp lại nội dung đã học trong tuần. | 16/10/2026 | 16/10/2026 | https://cloudjourney.awsstudygroup.com/ |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2 | - Khái niệm cơ sở dữ liệu: khóa, index, partition, execution plan, buffer và log <br> - So sánh RDBMS và NoSQL <br> - So sánh OLTP và OLAP | 12/10/2026 | 12/10/2026 | <https://www.youtube.com/watch?v=OOD2RwWuLRw&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=217> |
+| 3 | - Tìm hiểu Amazon Redshift và ElastiCache <br> - **Thực hành:** Lab 5 (Amazon RDS) và Lab 43 (DMS & SCT) | 13/10/2026 | 13/10/2026 | <https://docs.aws.amazon.com/redshift/> <br> <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - SQL cơ bản: SELECT, INSERT, UPDATE, DELETE <br> - JOIN, GROUP BY, ORDER BY | 14/10/2026 | 14/10/2026 | <https://www.w3schools.com/sql/> |
+| 5 | - SQL nâng cao: subquery, hàm tổng hợp và ràng buộc <br> - Tối ưu truy vấn | 15/10/2026 | 15/10/2026 | <https://www.w3schools.com/sql/> |
+| 6 | - **Thực hành Amazon RDS:** <br> &emsp; + Tạo và kết nối cơ sở dữ liệu <br> &emsp; + Chạy truy vấn <br> &emsp; + Sao lưu, tạo snapshot và khôi phục | 16/10/2026 | 16/10/2026 | <https://docs.aws.amazon.com/rds/> |
 
-### Kết quả đạt được tuần 5:
+### Kết quả đạt được trong tuần 5
 
+* Hiểu kiến thức nền tảng về cơ sở dữ liệu và khi nào dùng hệ thống OLTP hay OLAP.
 
-* Hiểu được Amazon RDS là dịch vụ quản lý cơ sở dữ liệu quan hệ trên AWS, giúp giảm bớt công việc cài đặt và quản lý Database thủ công.
+* Thực hành với RDS, Redshift và ElastiCache.
 
-* Nắm được một số Database Engine phổ biến trên RDS:
-  * MySQL: Cơ sở dữ liệu quan hệ thường dùng trong các ứng dụng web.
-  * PostgreSQL: Hệ quản trị cơ sở dữ liệu có nhiều tính năng nâng cao.
-  * MariaDB: Hệ quản trị cơ sở dữ liệu tương thích với MySQL.
+* Hoàn thành Lab 5 (RDS), lab Redshift và Lab 43 (DMS & SCT).
 
-* Biết cách tạo và cấu hình RDS MySQL:
-  * Tạo DB Instance và lựa chọn cấu hình phù hợp.
-  * Sử dụng DB Subnet Group để xác định mạng cho Database.
-  * Cấu hình Security Group để cho phép kết nối đến RDS.
-  * Kiểm tra trạng thái Database sau khi tạo.
+* Viết SQL từ truy vấn CRUD cơ bản đến subquery và hàm tổng hợp.
 
-* Thực hành kết nối và sử dụng RDS MySQL:
-  * Kết nối từ EC2 đến RDS thông qua Endpoint và Port.
-  * Tạo Database và Table để lưu trữ dữ liệu.
-  * Sử dụng các câu lệnh SQL cơ bản như CREATE, INSERT, SELECT.
-  * Kiểm tra dữ liệu sau khi thêm vào Database.
+* Sao lưu, tạo snapshot và khôi phục cơ sở dữ liệu RDS.
 
-* Tìm hiểu cách sao lưu và khôi phục dữ liệu trên RDS:
-  * Automated Backup: Tự động sao lưu dữ liệu theo cấu hình.
-  * Manual Snapshot: Tạo bản sao lưu thủ công khi cần thiết.
-  * Biết cách sử dụng Snapshot để khôi phục Database.
-
-* Biết cách theo dõi hoạt động của Database:
-  * Kiểm tra trạng thái DB Instance trên AWS Console.
-  * Theo dõi CPU, dung lượng lưu trữ và số lượng kết nối.
-  * Xem Logs để tìm hiểu nguyên nhân khi Database gặp lỗi.
-  * Kiểm tra khả năng kết nối và truy vấn dữ liệu.
-
-* Hiểu rõ hơn cách kết hợp các dịch vụ AWS:
-  * EC2 dùng để chạy ứng dụng và kết nối đến Database.
-  * RDS dùng để lưu trữ và quản lý dữ liệu.
-  * VPC và Security Group giúp kiểm soát kết nối giữa các tài nguyên.
-
-* Biết cách kiểm tra và xóa các tài nguyên không còn sử dụng sau khi hoàn thành bài lab để hạn chế phát sinh chi phí trên AWS.
+* Biết áp dụng lý thuyết cơ sở dữ liệu khi thiết kế kiến trúc trên AWS.
