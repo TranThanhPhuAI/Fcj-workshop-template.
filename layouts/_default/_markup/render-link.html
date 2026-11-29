@@ -1,0 +1,20 @@
+{{- /* Make links work on GitHub Pages sub-paths (and its case-sensitive URLs):
+       - files next to the page (./attachments/x) -> their real published URL
+       - root-relative links (/images/x)         -> prefixed with the site base path
+       - relative page links (4.1-Event1/)        -> lower-cased, like Hugo's page URLs */ -}}
+{{- $href := .Destination -}}
+{{- $u := urls.Parse $href -}}
+{{- if and (not $u.IsAbs) (not (hasPrefix $href "#")) (not (hasPrefix $href "mailto:")) -}}
+  {{- with .Page.Resources.Get (strings.TrimPrefix "./" $u.Path) -}}
+    {{- $href = .RelPermalink -}}
+  {{- else -}}
+    {{- if hasPrefix $href "//" -}}
+    {{- else if hasPrefix $href "/" -}}
+      {{- $href = relURL (strings.TrimPrefix "/" $href) -}}
+    {{- else if hasSuffix $u.Path "/" -}}
+      {{- $href = lower $href -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /**/ -}}
