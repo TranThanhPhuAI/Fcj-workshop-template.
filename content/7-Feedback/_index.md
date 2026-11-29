@@ -6,42 +6,19 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The working environment at First Cloud AI Journey is friendly and open. During my 9 sessions at the office on the 26th floor of Bitexco Financial Tower, the FCAJ members were always ready to help when I got stuck, and questions were answered quickly even outside working hours through the community groups. The workspace is tidy and comfortable, which helped me focus. I think a few more team-building or social activities would help interns get to know each other better.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+The mentors guided me clearly and gave useful feedback on my work. Instead of giving me the answer right away, they encouraged me to try and solve problems on my own first, which helped me understand things more deeply. The admin team took care of the paperwork, shared the documents I needed and kept everyone updated on schedules and events, so the internship went smoothly.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+I study Artificial Intelligence, and the program fit my major well. Besides cloud services, I learned how AI applications are built and deployed on AWS, such as RAG chatbots, AI agents and recommendation systems. It also introduced me to areas I had not studied much at university, like networking, security and DevOps, which gave me a more complete view of how an AI product runs in practice.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+I learned a lot in a short time: from core AWS services, networking, storage and databases to architecture design, Infrastructure as Code and CI/CD. The 4 events I joined (Buildathon Kickoff, AWS Cloud and AI Day, the Fireside Chat with Dr. Werner Vogels and FCAJ Community Day) let me hear from experienced engineers and business leaders, which helped me think more clearly about my career path. I also improved my teamwork, my communication and the way I write technical documents.
 
 **5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
-
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
-
----
-
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
-
----
-
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+The culture is positive: people respect each other, work seriously and still keep a cheerful atmosphere. Members share knowledge openly and support one another regardless of their role or experience. This made me feel like a real part of the community, even as an intern.

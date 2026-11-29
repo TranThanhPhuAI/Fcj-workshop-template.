@@ -1,21 +1,20 @@
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-11-27
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship at **Amazon Web Services Vietnam Company Limited**, in the **First Cloud AI Journey** program, from **September 14, 2026** to **November 30, 2026**, I had the chance to connect what I learned at university with real work, and to build both technical and professional skills.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+Over the internship, I went to the office for **9 sessions** and took part in **4 events**: [Buildathon Kickoff: Code the Future with CMC Global](../4-eventparticipated/4.1-event1/), [AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party](../4-eventparticipated/4.2-event2/), [Fireside Chat with Dr. Werner](../4-eventparticipated/4.3-event3/) and [FCAJ Community Day](../4-eventparticipated/4.4-event4/). The number of sessions was not large, but each one helped me learn something new, meet people in the cloud community, and talk directly with the mentors and other members of the program.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Over these weeks, I learned AWS step by step: from the core services, networking, storage, security and databases to architecture design, CI/CD and finishing a project. I also learned to work in a more professional way, moving from a student's mindset to that of someone working in a company. I see this as an important change for my future career.
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+In terms of work ethic, I always tried to complete my tasks well, follow the workplace rules, and actively work with my teammates to get things done efficiently.
+
+To reflect on my internship objectively, I evaluated myself on the following criteria:
 
 | No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
@@ -34,6 +33,6 @@ To objectively reflect on my internship period, I would like to evaluate myself 
 
 ### Needs Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+* Be more disciplined: go to the office more regularly and follow the company's rules and schedule more strictly.
+* Improve problem-solving: analyze problems more carefully before choosing a solution.
+* Communicate better, both day to day and at work, including reporting progress and handling situations.
