@@ -21,7 +21,7 @@ pre: " <b> 4. </b> "
 
 Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là những món quà và những khoảnh khắc rất tuyệt vời.
 
-### [Event 1](4.1-Event1/)
+### [Event 1](4.1-event1/)
 &emsp;**Tên sự kiện:** Buildathon Kickoff: Code the Future with CMC Global
 
 &emsp;**Thời gian:** 9:00 – 12:00, Thứ Bảy, 26/09/2026
@@ -32,7 +32,7 @@ Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là
 
 ---
 
-### [Event 2](4.2-Event2/)
+### [Event 2](4.2-event2/)
 &emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi 2026 – Watch Party TP.HCM
 
 &emsp;**Thời gian:** 8:00 – 17:00, Thứ Ba, 29/09/2026
@@ -43,7 +43,7 @@ Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là
 
 ---
 
-### [Event 3](4.3-Event3/)
+### [Event 3](4.3-event3/)
 &emsp;**Tên sự kiện:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam
 
 &emsp;**Thời gian:** 8:30 – 12:00, Thứ Sáu, 02/10/2026
@@ -54,7 +54,7 @@ Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là
 
 ---
 
-### [Event 4](4.4-Event4/)
+### [Event 4](4.4-event4/)
 &emsp;**Tên sự kiện:** FCAJ Community Day
 
 &emsp;**Thời gian:** 9:00 – 12:00, Thứ Bảy, 24/10/2026
