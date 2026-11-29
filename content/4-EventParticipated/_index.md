@@ -19,7 +19,7 @@ pre: " <b> 4. </b> "
 
 During my internship, I participated in four events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
 
-### [Event 1](4.1-event1/)
+### [Event 1](4.1-Event1/)
 &emsp;**Event Name:** Buildathon Kickoff: Code the Future with CMC Global
 
 &emsp;**Date & Time:** 09:00 – 12:00, Saturday, September 26, 2026
@@ -30,7 +30,7 @@ During my internship, I participated in four events. Each one was a memorable ex
 
 ---
 
-### [Event 2](4.2-event2/)
+### [Event 2](4.2-Event2/)
 &emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 – Ho Chi Minh City Watch Party
 
 &emsp;**Date & Time:** 08:00 – 17:00, Tuesday, September 29, 2026
@@ -41,7 +41,7 @@ During my internship, I participated in four events. Each one was a memorable ex
 
 ---
 
-### [Event 3](4.3-event3/)
+### [Event 3](4.3-Event3/)
 &emsp;**Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam
 
 &emsp;**Date & Time:** 08:30 – 12:00, Friday, October 2, 2026
@@ -52,7 +52,7 @@ During my internship, I participated in four events. Each one was a memorable ex
 
 ---
 
-### [Event 4](4.4-event4/)
+### [Event 4](4.4-Event4/)
 &emsp;**Event Name:** FCAJ Community Day
 
 &emsp;**Date & Time:** 09:00 – 12:00, Saturday, October 24, 2026
