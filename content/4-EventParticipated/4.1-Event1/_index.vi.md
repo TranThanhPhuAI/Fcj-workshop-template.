@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch “Buildrathon Kickoff: Code the Future with CMC Global”
+# Bài thu hoạch “Buildathon Kickoff: Code the Future with CMC Global”
 
 ### Mục Đích Của Sự Kiện
 
@@ -87,7 +87,7 @@ pre: " <b> 4.1. </b> "
 
 ### Trải nghiệm trong event
 
-Tham gia **Buildrathon Kickoff** là một trải nghiệm bổ ích, vừa học kiến thức vừa thực hành và kết nối ngay tại chỗ. Một số trải nghiệm nổi bật:
+Tham gia **Buildathon Kickoff** là một trải nghiệm bổ ích, vừa học kiến thức vừa thực hành và kết nối ngay tại chỗ. Một số trải nghiệm nổi bật:
 
 #### Học hỏi từ các diễn giả
 

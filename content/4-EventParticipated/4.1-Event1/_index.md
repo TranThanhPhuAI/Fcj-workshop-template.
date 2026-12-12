@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.1 </b> "
 ---
 
-# Event Report: “Buildrathon Kickoff: Code the Future with CMC Global”
+# Event Report: “Buildathon Kickoff: Code the Future with CMC Global”
 
 ### Purpose of the Event
 
@@ -87,7 +87,7 @@ pre: " <b> 4.1 </b> "
 
 ### Event Experience
 
-Joining the **Buildrathon Kickoff** was a useful experience, combining learning, hands-on practice, and networking on the spot. Some highlights:
+Joining the **Buildathon Kickoff** was a useful experience, combining learning, hands-on practice, and networking on the spot. Some highlights:
 
 #### Learning from the speakers
 

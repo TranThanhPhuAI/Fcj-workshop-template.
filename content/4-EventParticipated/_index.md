@@ -17,7 +17,7 @@ pre: " <b> 4. </b> "
 > * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
 > * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
 
-During my internship, I participated in four events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+During my internship, I participated in five events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
 
 ### [Event 1](4.1-event1/)
 &emsp;**Event Name:** Buildathon Kickoff: Code the Future with CMC Global
@@ -56,6 +56,17 @@ During my internship, I participated in four events. Each one was a memorable ex
 &emsp;**Event Name:** FCAJ Community Day
 
 &emsp;**Date & Time:** 09:00 – 12:00, Saturday, October 24, 2026
+
+&emsp;**Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+
+&emsp;**Role:** Attendee
+
+---
+
+### [Event 5](4.5-event5/)
+&emsp;**Event Name:** FCAJ CloudOps Workshop
+
+&emsp;**Date & Time:** 09:00 – 12:00, Saturday, December 12, 2026
 
 &emsp;**Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
 

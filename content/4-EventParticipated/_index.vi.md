@@ -19,7 +19,7 @@ pre: " <b> 4. </b> "
 > * Việc liệt kê này giúp thể hiện rõ sự tham gia thực tế của bạn, cũng như các kỹ năng mềm và kinh nghiệm bạn đã tích lũy qua từng sự kiện.
 
 
-Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là những món quà và những khoảnh khắc rất tuyệt vời.
+Trong quá trình thực tập, em đã tham gia 5 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là những món quà và những khoảnh khắc rất tuyệt vời.
 
 ### [Event 1](4.1-event1/)
 &emsp;**Tên sự kiện:** Buildathon Kickoff: Code the Future with CMC Global
@@ -58,6 +58,17 @@ Trong quá trình thực tập, em đã tham gia 4 events, với mỗi event là
 &emsp;**Tên sự kiện:** FCAJ Community Day
 
 &emsp;**Thời gian:** 9:00 – 12:00, Thứ Bảy, 24/10/2026
+
+&emsp;**Địa điểm:** Tầng 26, Bitexco Financial Tower, 2 Hải Triều, TP.HCM
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự
+
+---
+
+### [Event 5](4.5-event5/)
+&emsp;**Tên sự kiện:** FCAJ CloudOps Workshop
+
+&emsp;**Thời gian:** 9:00 – 12:00, Thứ Bảy, 12/12/2026
 
 &emsp;**Địa điểm:** Tầng 26, Bitexco Financial Tower, 2 Hải Triều, TP.HCM
 
