@@ -1,4 +1,3 @@
-
 ---
 title: "Project Proposal"
 date: 2026-11-28

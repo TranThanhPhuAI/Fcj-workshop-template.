@@ -8,37 +8,35 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives
 
-* Review and finalize the features of the CoupleLife AI project (formerly LoveSpot).
-* Design the architecture, deploy the system on AWS and set up CI/CD.
-* Set up monitoring, run security checks and optimize costs.
-* Finish the documentation and the final presentation slides.
+* Design and finalize the AWS architecture for the CoupleLife AI project (formerly LoveSpot).
+* Estimate, verify, and optimize the system's operating costs.
+* Complete the architecture diagram and documentation for the final report.
 
 ### Tasks Carried Out This Week
 
 | Day | Tasks | Start Date | End Date | Reference Material |
 | --- | ----- | ---------- | -------- | ------------------ |
-| 2 | - Review the source code and features of the LoveSpot project <br> - Identify database requirements and connection settings | 23/11/2026 | 23/11/2026 | - |
-| 3 | - Research options for packaging and deploying the application <br> - Create a trial RDS database (Single-AZ) | 24/11/2026 | 24/11/2026 | <https://docs.aws.amazon.com/rds/> |
-| 4 | - Finalize the CoupleLife AI features <br> - Connect the application to MySQL on RDS and test | 25/11/2026 | 25/11/2026 | <https://docs.aws.amazon.com/rds/> |
-| 5 | - Design and adjust the AWS architecture <br> - Switch RDS to Multi-AZ | 26/11/2026 | 26/11/2026 | <https://docs.aws.amazon.com/rds/> |
-| 6 | - Prepare the cost estimate <br> - Deploy the system on AWS (EC2, RDS) <br> - Create CloudWatch alarms and a monitoring dashboard (CPU, requests, DB connections, 4xx/5xx errors) with email alerts through SNS | 27/11/2026 | 27/11/2026 | <https://calculator.aws/> <br> <https://docs.aws.amazon.com/cloudwatch/> |
-| 7 | - Set up GitHub, AWS CodeBuild, CodeDeploy and CodePipeline to deploy to EC2 <br> - Test the pipeline and the whole system end to end <br> - Review security with Trusted Advisor and GuardDuty; add WAF rules against SQL injection and XSS; review IAM roles | 28/11/2026 | 28/11/2026 | <https://docs.aws.amazon.com/codepipeline/> <br> <https://docs.aws.amazon.com/guardduty/> |
-| Sun | - Remove unused resources and downsize the dev instances from t3.medium to t3.micro to cut costs <br> - Finish the architecture diagram, Proposal, Workshop and Project Summary <br> - Write the runbook, the redeployment guide and the cost report <br> - Prepare the final slides: architecture, challenges and lessons learned | 29/11/2026 | 29/11/2026 | - |
+| 2 | - Review CoupleLife AI features to identify the components to deploy <br> - List requirements for performance, availability, security, and budget | 23/11/2026 | 23/11/2026 | - |
+| 3 | - Sketch the overall architecture: VPC, public/private subnets, ALB, EC2, RDS, S3 <br> - Compare deployment options (EC2, ECS, Lambda) in terms of cost and complexity | 24/11/2026 | 24/11/2026 | <https://docs.aws.amazon.com/wellarchitected/> |
+| 4 | - Finalize the architecture across 2 Availability Zones with RDS Multi-AZ <br> - Add CloudFront, WAF, Route 53, IAM, and CloudWatch to the diagram <br> - Draw the detailed architecture diagram | 25/11/2026 | 25/11/2026 | <https://docs.aws.amazon.com/vpc/> <br> <https://docs.aws.amazon.com/rds/> |
+| 5 | - Build a cost estimate for each service using the AWS Pricing Calculator <br> - Prepare 2 scenarios: dev environment and production environment <br> - Compare On-Demand with Reserved Instances / Savings Plans | 26/11/2026 | 26/11/2026 | <https://calculator.aws/> |
+| 6 | - Track actual costs with Cost Explorer and compare them with the estimate <br> - Identify resources incurring unnecessary costs <br> - Set up AWS Budgets with alerts when spending exceeds thresholds | 27/11/2026 | 27/11/2026 | <https://docs.aws.amazon.com/cost-management/> |
+| 7 | - Adjust the architecture to reduce costs: downsize the dev instance, apply S3 lifecycle policies, shorten log retention <br> - Update the cost estimate after optimization <br> - Evaluate the architecture against the 6 Well-Architected pillars | 28/11/2026 | 28/11/2026 | <https://docs.aws.amazon.com/wellarchitected/> |
+| CN | - Finalize the architecture diagram, Proposal, and Project Summary <br> - Write the cost report (estimate, actual, optimization options) <br> - Prepare the architecture and cost sections of the final presentation slides | 29/11/2026 | 29/11/2026 | - |
 
 ### Week 11 Achievements
 
-* Completed the main features of CoupleLife AI.
+* Completed the final AWS architecture diagram, covering networking, application, database, content delivery, and security components.
 
-* Ran RDS in Multi-AZ mode, with the application servers connected to the database.
+* Produced a detailed cost estimate for each service, for both the dev and production environments.
 
-* Built an automated CI/CD pipeline: every commit triggers a build and the application is deployed to EC2 with a rolling deployment, without downtime.
+* Set up AWS Budgets with alerts for when costs exceed thresholds, and reconciled actual costs against the estimate.
 
-* Built a CloudWatch dashboard with email alerts through SNS; added WAF rules and reviewed the IAM roles.
+* Reduced monthly costs by downsizing the dev instance, applying S3 lifecycle policies, and shortening log retention.
 
-* Reduced costs by removing unused resources and downsizing the dev instances.
-
-* Completed the documentation (architecture diagram, Proposal, Workshop, Project Summary, runbook, cost report) and the final slides.
+* Completed the cost report, Proposal, Project Summary, and the architecture and cost sections of the final slides.
 
 ### Challenges and Lessons Learned
 
-* Lessons learned about cold starts and health check configuration.
+* Actual costs differed from the initial estimate because of overlooked extras such as NAT Gateway, outbound data transfer, and log storage. Lesson: include hidden costs when building an estimate.
+* Choosing between deployment options requires balancing cost, operational complexity, and the project's real needs.
